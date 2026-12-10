@@ -1,0 +1,273 @@
+{
+  "created_at": "2026-12-08T13:56:45+00:00",
+  "data_version": "28d61a43df50",
+  "sklearn_version": "1.9.1",
+  "model": "L2 (C da CV)",
+  "C": 0.03162277660168379,
+  "class_weight": null,
+  "split": {
+    "seed": 42,
+    "train": 21000,
+    "validation": 4500,
+    "test": 4500,
+    "stratified": true
+  },
+  "costs": {
+    "false_negative": 5.0,
+    "false_positive": 1.0,
+    "bayes_threshold": 0.16666666666666666
+  },
+  "threshold": 0.16,
+  "expected_cost_test": 0.5682222222222222,
+  "test": {
+    "L2 (C da CV)": {
+      "roc_auc": 0.7687,
+      "pr_auc": 0.533,
+      "log_loss": 0.4384,
+      "brier": 0.1376,
+      "threshold": 0.16,
+      "expected_cost": 0.5682,
+      "precision": 0.3826,
+      "recall": 0.7176,
+      "approval_rate": 0.5853
+    },
+    "Dummy (approva tutti)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.2211,
+      "log_loss": 7.9697,
+      "brier": 0.2211,
+      "threshold": 0.5,
+      "expected_cost": 1.1056,
+      "precision": 0.0,
+      "recall": 0.0,
+      "approval_rate": 1.0
+    },
+    "Regola PAY_0 >= 2": {
+      "roc_auc": 0.6475,
+      "pr_auc": 0.3832,
+      "log_loss": 6.4158,
+      "brier": 0.178,
+      "threshold": 0.5,
+      "expected_cost": 0.7664,
+      "precision": 0.7055,
+      "recall": 0.3347,
+      "approval_rate": 0.8951
+    }
+  },
+  "validation": {
+    "Dummy (approva tutti)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.2211,
+      "log_loss": 7.9697,
+      "brier": 0.2211,
+      "threshold": 0.5,
+      "expected_cost": 1.1056,
+      "precision": 0.0,
+      "recall": 0.0,
+      "approval_rate": 1.0
+    },
+    "Regola PAY_0 >= 2": {
+      "roc_auc": 0.6504,
+      "pr_auc": 0.3928,
+      "log_loss": 6.2716,
+      "brier": 0.174,
+      "threshold": 0.5,
+      "expected_cost": 0.7616,
+      "precision": 0.7325,
+      "recall": 0.3357,
+      "approval_rate": 0.8987
+    },
+    "Logistica (C=inf)": {
+      "roc_auc": 0.7834,
+      "pr_auc": 0.5601,
+      "log_loss": 0.4271,
+      "brier": 0.1332,
+      "threshold": 0.16,
+      "expected_cost": 0.534,
+      "precision": 0.4014,
+      "recall": 0.7367,
+      "approval_rate": 0.5942
+    },
+    "L2 (C da CV)": {
+      "roc_auc": 0.7833,
+      "pr_auc": 0.5602,
+      "log_loss": 0.4272,
+      "brier": 0.1333,
+      "threshold": 0.16,
+      "expected_cost": 0.5344,
+      "precision": 0.401,
+      "recall": 0.7367,
+      "approval_rate": 0.5938
+    },
+    "L1 (C da CV)": {
+      "roc_auc": 0.7833,
+      "pr_auc": 0.5601,
+      "log_loss": 0.4271,
+      "brier": 0.1332,
+      "threshold": 0.16,
+      "expected_cost": 0.534,
+      "precision": 0.4014,
+      "recall": 0.7367,
+      "approval_rate": 0.5942
+    },
+    "L2 balanced": {
+      "roc_auc": 0.7832,
+      "pr_auc": 0.5577,
+      "log_loss": 0.543,
+      "brier": 0.1763,
+      "threshold": 0.4,
+      "expected_cost": 0.5371,
+      "precision": 0.3999,
+      "recall": 0.7347,
+      "approval_rate": 0.5938
+    },
+    "L2 balanced + calibrazione": {
+      "roc_auc": 0.7832,
+      "pr_auc": 0.5578,
+      "log_loss": 0.4275,
+      "brier": 0.1335,
+      "threshold": 0.16,
+      "expected_cost": 0.5376,
+      "precision": 0.3957,
+      "recall": 0.7397,
+      "approval_rate": 0.5867
+    }
+  },
+  "cv_train_5fold": {
+    "roc_auc": {
+      "mean": 0.7765,
+      "std": 0.0112
+    },
+    "pr_auc": {
+      "mean": 0.5365,
+      "std": 0.0173
+    },
+    "log_loss": {
+      "mean": 0.4353,
+      "std": 0.0072
+    },
+    "brier": {
+      "mean": 0.1367,
+      "std": 0.0028
+    }
+  },
+  "fairness": {
+    "split": "test",
+    "threshold": 0.16,
+    "four_fifths": 0.8,
+    "attributes": {
+      "SEX": {
+        "disparate_impact": 0.9423739998350242,
+        "passes_four_fifths": true,
+        "equal_opportunity_difference": 0.024030125871273067,
+        "groups": {
+          "donna": {
+            "n": 2704,
+            "default_rate": 0.2089,
+            "approval_rate": 0.5991,
+            "tpr": 0.7097,
+            "fpr": 0.3193,
+            "precision": 0.3699,
+            "good_approval_rate": 0.6807
+          },
+          "uomo": {
+            "n": 1796,
+            "default_rate": 0.2394,
+            "approval_rate": 0.5646,
+            "tpr": 0.7279,
+            "fpr": 0.3433,
+            "precision": 0.4003,
+            "good_approval_rate": 0.6567
+          }
+        }
+      },
+      "AGE": {
+        "disparate_impact": 0.9062528307368889,
+        "passes_four_fifths": true,
+        "equal_opportunity_difference": 0.03810517132816704,
+        "groups": {
+          "30-50": {
+            "n": 2678,
+            "default_rate": 0.2166,
+            "approval_rate": 0.5986,
+            "tpr": 0.6966,
+            "fpr": 0.3198,
+            "precision": 0.3758,
+            "good_approval_rate": 0.6802
+          },
+          "<30": {
+            "n": 1457,
+            "default_rate": 0.2203,
+            "approval_rate": 0.5717,
+            "tpr": 0.7477,
+            "fpr": 0.338,
+            "precision": 0.3846,
+            "good_approval_rate": 0.662
+          },
+          ">50": {
+            "n": 365,
+            "default_rate": 0.2575,
+            "approval_rate": 0.5425,
+            "tpr": 0.7447,
+            "fpr": 0.3579,
+            "precision": 0.4192,
+            "good_approval_rate": 0.6421
+          }
+        }
+      }
+    },
+    "passes_all": true,
+    "four_fifths_threshold_range": {
+      "min": 0.14,
+      "max": 0.95,
+      "contiguous": true
+    },
+    "variants_test": {
+      "nessuno": {
+        "soglia": 0.16,
+        "AUC": 0.7687,
+        "costo": 0.5682,
+        "approvazione": 0.5853,
+        "DI sesso": 0.9424,
+        "EOD sesso": 0.024,
+        "DI età": 0.9063,
+        "EOD età": 0.0381
+      },
+      "+ SEX": {
+        "soglia": 0.17,
+        "AUC": 0.7696,
+        "costo": 0.558,
+        "approvazione": 0.6169,
+        "DI sesso": 0.8813,
+        "EOD sesso": 0.0709,
+        "DI età": 0.91,
+        "EOD età": 0.0309
+      },
+      "+ AGE": {
+        "soglia": 0.15,
+        "AUC": 0.7686,
+        "costo": 0.5613,
+        "approvazione": 0.5376,
+        "DI sesso": 0.9273,
+        "EOD sesso": 0.0279,
+        "DI età": 0.7488,
+        "EOD età": 0.1371
+      },
+      "+ SEX + AGE": {
+        "soglia": 0.15,
+        "AUC": 0.7694,
+        "costo": 0.5651,
+        "approvazione": 0.5364,
+        "DI sesso": 0.8287,
+        "EOD sesso": 0.093,
+        "DI età": 0.7676,
+        "EOD età": 0.1182
+      }
+    },
+    "proxy_probe_auc": {
+      "donna (SEX = 2)": 0.5622,
+      "età < 30": 0.7969,
+      "età > 50": 0.7319
+    }
+  }
+}
